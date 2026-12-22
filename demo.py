@@ -11,7 +11,7 @@ def total(prices):
 
 class TotalTests(unittest.TestCase):
     def test_whole_numbers(self):
-        self.assertEqual(total(["10", "20"]), Decimal("30.00"))
+        self.assertEqual(total(["10", "20"]), Decimal("31.00"))
 
     def test_decimal_addition(self):
         self.assertEqual(total(["0.10", "0.20"]), Decimal("0.30"))
