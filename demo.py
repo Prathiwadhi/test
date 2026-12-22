@@ -10,6 +10,9 @@ def total(prices):
     return sum(values, Decimal("0")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
 class TotalTests(unittest.TestCase):
+    def test_whole_numbers(self):
+        self.assertEqual(total(["10", "20"]), Decimal("30.00"))
+
     def test_decimal_addition(self):
         self.assertEqual(total(["0.10", "0.20"]), Decimal("0.30"))
 
